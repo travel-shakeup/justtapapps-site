@@ -7,7 +7,7 @@ Website for Just Tap Apps LLC. Plain HTML and CSS, no build step. Whatever is on
 | File | Page |
 |---|---|
 | `index.html` | Home |
-| `apps.html` | Our Apps (Snooze Bully featured; Atlas Noches and Travel Shakeup shown as "In development") |
+| `apps.html` | Our Apps (Snooze Bully featured; Atlas Noches, Travel Shakeup and Golf Spot shown as "In development") |
 | `about.html` | About |
 | `contact.html` | Contact and support |
 | `privacy.html` | Privacy Policy |
@@ -16,7 +16,7 @@ Website for Just Tap Apps LLC. Plain HTML and CSS, no build step. Whatever is on
 | `disclaimer.html` | Disclaimer |
 | `style.css` | Shared styles for every page |
 
-Images: `logo-icon.png`, `hero.jpg`, `snooze-bully.png`, `atlas-noches.png`, `travel-shakeup.png`.
+Images: `logo-icon.png`, `hero.jpg`, `snooze-bully.png`, `atlas-noches.png`, `travel-shakeup.png`, `golf-spot.png`.
 
 Every page has a strict Content-Security-Policy meta tag: only same-site styles and images, no scripts, no outside fonts, no forms.
 
@@ -53,5 +53,5 @@ Leave the email records alone: MX (Google Workspace), SPF, DKIM, DMARC and the R
 ## To do
 
 - [ ] When Snooze Bully is on Google Play, replace "Coming soon to Google Play" in `apps.html` with a real store link.
-- [ ] When Atlas Noches or Travel Shakeup launches: restore its full card in `apps.html`, add its sections back to `disclaimer.html` and `privacy.html`, and mention it in the meta descriptions in `index.html` and `apps.html`.
+- [ ] When Atlas Noches, Travel Shakeup or Golf Spot launches: restore its full card in `apps.html`, add its sections back to `disclaimer.html` and `privacy.html`, and mention it in the meta descriptions in `index.html` and `apps.html`.
 - [ ] Before any iPhone launch, update the Google Play-specific wording (subscriptions, refunds, cancellation) in `terms.html`, `privacy.html` and `delete-account.html`.

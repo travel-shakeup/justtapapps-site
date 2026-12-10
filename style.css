@@ -66,11 +66,11 @@ h1,h2,h3{letter-spacing:-.02em;line-height:1.1}
 .store b{display:block;color:var(--text);font-size:15px}
 .store small{font-size:12px}
 a.store:hover{border-color:var(--c)}
-.snooze{--c:#fb923c} .noches{--c:var(--purple)} .travel{--c:var(--cyan)}
+.snooze{--c:#fb923c} .noches{--c:var(--purple)} .travel{--c:var(--cyan)} .golf{--c:#4ade80}
 .note{text-align:center;color:var(--muted);margin-bottom:80px}
 .featured{max-width:760px;margin:56px auto 0}
 .soon-title{text-align:center;font-size:clamp(26px,3.4vw,34px);font-weight:900;margin:72px 0 24px}
-.soon-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:760px;margin:0 auto 40px}
+.soon-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:1100px;margin:0 auto 40px}
 .soon{display:flex;align-items:center;gap:18px;padding:22px}
 .soon .app-icon{flex-basis:80px;width:80px;height:80px}
 .soon h3{font-size:22px;font-weight:900;color:var(--c)}
