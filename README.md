@@ -7,7 +7,7 @@ Website for Just Tap Apps LLC. Plain HTML and CSS, no build step. Whatever is on
 | File | Page |
 |---|---|
 | `index.html` | Home |
-| `apps.html` | Our Apps (Snooze Bully featured; Atlas Noches, Travel Shakeup and Golf Spot shown as "In development") |
+| `apps.html` | Our Apps (Snooze Bully featured; Golf Spot below it as "Coming soon" (Android and iPhone); Atlas Noches and Travel Shakeup shown as "In development") |
 | `about.html` | About |
 | `contact.html` | Contact and support |
 | `privacy.html` | Privacy Policy |
@@ -53,5 +53,6 @@ Leave the email records alone: MX (Google Workspace), SPF, DKIM, DMARC and the R
 ## To do
 
 - [ ] When Snooze Bully is on Google Play, replace "Coming soon to Google Play" in `apps.html` with a real store link.
+- [ ] Before Golf Spot launches on iPhone: add App Store wording (subscriptions, refunds, cancellation, account deletion) to `terms.html`, `privacy.html` and `delete-account.html`, which currently only mention Google Play.
 - [ ] When Atlas Noches, Travel Shakeup or Golf Spot launches: restore its full card in `apps.html`, add its sections back to `disclaimer.html` and `privacy.html`, and mention it in the meta descriptions in `index.html` and `apps.html`.
 - [ ] Before any iPhone launch, update the Google Play-specific wording (subscriptions, refunds, cancellation) in `terms.html`, `privacy.html` and `delete-account.html`.
